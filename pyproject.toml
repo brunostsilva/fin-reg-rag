@@ -9,10 +9,10 @@ description = "RAG service for querying financial/payments regulation documents,
 requires-python = ">=3.12"
 readme = "README.md"
 dependencies = [
-    "fastapi>=0.165.0",
-    "uvicorn[standard]>=0.54.0",
+    "fastapi>=0.165.2",
+    "uvicorn[standard]>=0.55.0",
     "pydantic>=2.14.4",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "langchain-core>=1.8.5",
     "langchain-text-splitters>=1.2.0",
     "langchain-openai>=1.8.5",
